@@ -204,14 +204,31 @@ window.nsicApp = function () {
       this.showToast('Filtros globales restablecidos (Vista Nacional 2026).', 'info');
     },
 
-    selectStateFromMap(code, navigateToMap = false) {
+    selectStateFromMap(code, navigateToMap = false, fromMapClick = false) {
       this.selectedStateCode = code;
       this.mapViewMode = 'state';
       if (navigateToMap) {
         this.activeModule = 'map';
+        this.$nextTick(() => {
+          this.renderActiveModuleVisuals(true);
+          this.refreshIcons();
+        });
+        return;
       }
+
+      // Actualizar en sitio sin destruir la capa GeoJSON ni cerrar el popup activo
+      if (!fromMapClick) {
+        if (this.activeModule === 'map') {
+          window.NSICMapEngine.highlightState('national-map-container', code, { openPopup: true, fitBounds: true });
+        } else if (this.activeModule === 'dashboard') {
+          window.NSICMapEngine.highlightState('dashboard-map-container', code, { openPopup: true, fitBounds: false });
+        }
+      }
+
       this.$nextTick(() => {
-        this.renderActiveModuleVisuals();
+        if (this.activeModule === 'map' && this.selectedStateObj && this.analytics) {
+          window.NSICChartsEngine.renderStateProfileChart('chart-state-profile', this.selectedStateObj, this.analytics.states);
+        }
         this.refreshIcons();
       });
     },
@@ -227,7 +244,7 @@ window.nsicApp = function () {
       this.$nextTick(() => this.renderActiveModuleVisuals());
     },
 
-    async renderActiveModuleVisuals() {
+    async renderActiveModuleVisuals(openPopupOnMount = false) {
       if (!this.analytics) return;
       const CE = window.NSICChartsEngine;
       const ME = window.NSICMapEngine;
@@ -248,7 +265,8 @@ window.nsicApp = function () {
           layerKey: this.mapLayer,
           selectedStateCode: this.selectedStateCode,
           compact: true,
-          onSelectState: (code) => this.selectStateFromMap(code, false)
+          openPopupOnMount,
+          onSelectState: (code) => this.selectStateFromMap(code, false, true)
         });
         if (legend) this.mapLegend = legend;
 
@@ -265,11 +283,8 @@ window.nsicApp = function () {
           layerKey: this.mapLayer,
           selectedStateCode: this.selectedStateCode,
           compact: false,
-          onSelectState: (code) => {
-            this.selectedStateCode = code;
-            this.mapViewMode = 'state';
-            this.$nextTick(() => this.renderActiveModuleVisuals());
-          }
+          openPopupOnMount,
+          onSelectState: (code) => this.selectStateFromMap(code, false, true)
         });
         if (legend) this.mapLegend = legend;
         if (this.selectedStateObj) {

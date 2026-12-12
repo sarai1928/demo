@@ -152,6 +152,33 @@ html, body {
   border-top-color: rgba(34, 211, 238, 0.5) !important;
 }
 
+.intel-map-popup .leaflet-popup-content-wrapper {
+  background: rgba(7, 18, 36, 0.97) !important;
+  color: #e2e8f0 !important;
+  border: 1px solid rgba(34, 211, 238, 0.55) !important;
+  border-radius: 0.65rem !important;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.78) !important;
+}
+
+.intel-map-popup .leaflet-popup-content {
+  margin: 12px 14px !important;
+}
+
+.intel-map-popup .leaflet-popup-tip {
+  background: rgba(7, 18, 36, 0.97) !important;
+  border: 1px solid rgba(34, 211, 238, 0.45) !important;
+}
+
+.intel-map-popup .leaflet-popup-close-button {
+  color: #94a3b8 !important;
+  font-size: 18px !important;
+  padding: 4px 6px !important;
+}
+
+.intel-map-popup .leaflet-popup-close-button:hover {
+  color: #22d3ee !important;
+}
+
 /* Scrollbar oscuro elegante */
 ::-webkit-scrollbar {
   width: 7px;
