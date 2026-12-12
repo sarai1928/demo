@@ -1,0 +1,2061 @@
+{
+  "metadata": {
+    "dataset_name": "Plataforma Nacional de Inteligencia y Estadística de Seguridad Pública - Demo",
+    "version": "1.0.0",
+    "generated_at": "2026-12-12",
+    "classification": "DATOS FICTICIOS PARA DEMOSTRACIÓN",
+    "is_real_data": false,
+    "currency": "MXN",
+    "reporting_period": {
+      "from": "2026-01-01",
+      "to": "2026-12-12"
+    },
+    "important_notice": "Todos los registros, cantidades, municipios demostrativos y resultados de este archivo son sintéticos. No representan estadísticas oficiales ni hechos reales."
+  },
+  "catalogs": {
+    "institutions": [
+      "Guardia Nacional",
+      "Secretaría de la Defensa Nacional",
+      "Secretaría de Marina",
+      "Fiscalía General de la República",
+      "Secretaría de Seguridad y Protección Ciudadana",
+      "Fiscalía Estatal",
+      "Policía Estatal",
+      "Policía Municipal"
+    ],
+    "event_statuses": [
+      "borrador",
+      "pendiente_revision",
+      "validado",
+      "rechazado",
+      "publicado",
+      "rectificado"
+    ],
+    "operation_types": [
+      "Operativo coordinado",
+      "Cateo",
+      "Patrullaje",
+      "Acción de investigación",
+      "Puesto de inspección"
+    ],
+    "seizure_categories": [
+      {
+        "id": "narcotics",
+        "name": "Estupefacientes",
+        "unit": "kg"
+      },
+      {
+        "id": "firearms",
+        "name": "Armas de fuego",
+        "unit": "piezas"
+      },
+      {
+        "id": "ammunition",
+        "name": "Municiones",
+        "unit": "cartuchos"
+      },
+      {
+        "id": "vehicles",
+        "name": "Vehículos",
+        "unit": "unidades"
+      },
+      {
+        "id": "fuel",
+        "name": "Hidrocarburos",
+        "unit": "litros"
+      },
+      {
+        "id": "cash",
+        "name": "Dinero asegurado",
+        "unit": "MXN"
+      },
+      {
+        "id": "properties",
+        "name": "Inmuebles",
+        "unit": "inmuebles"
+      }
+    ],
+    "units": [
+      "piezas",
+      "unidades",
+      "kg",
+      "g",
+      "litros",
+      "MXN",
+      "cartuchos",
+      "inmuebles"
+    ]
+  },
+  "national_kpis": {
+    "operations": 2226,
+    "detentions": 1712,
+    "firearms_seized": 805,
+    "vehicles_seized": 403,
+    "narcotics_kg": 6704.4,
+    "fuel_liters_seized": 1079021,
+    "property_seizures": 194,
+    "rescued_people": 148
+  },
+  "states": [
+    {
+      "state_code": "AGU",
+      "state": "Aguascalientes",
+      "operations": 99,
+      "detentions": 26,
+      "firearms_seized": 4,
+      "vehicles_seized": 25,
+      "narcotics_kg": 110.3,
+      "fuel_liters_seized": 14628,
+      "property_seizures": 2,
+      "rescued_people": 1
+    },
+    {
+      "state_code": "BCN",
+      "state": "Baja California",
+      "operations": 104,
+      "detentions": 81,
+      "firearms_seized": 8,
+      "vehicles_seized": 20,
+      "narcotics_kg": 165.0,
+      "fuel_liters_seized": 1952,
+      "property_seizures": 1,
+      "rescued_people": 3
+    },
+    {
+      "state_code": "BCS",
+      "state": "Baja California Sur",
+      "operations": 47,
+      "detentions": 76,
+      "firearms_seized": 41,
+      "vehicles_seized": 2,
+      "narcotics_kg": 216.8,
+      "fuel_liters_seized": 46925,
+      "property_seizures": 10,
+      "rescued_people": 8
+    },
+    {
+      "state_code": "CAM",
+      "state": "Campeche",
+      "operations": 71,
+      "detentions": 40,
+      "firearms_seized": 31,
+      "vehicles_seized": 20,
+      "narcotics_kg": 111.5,
+      "fuel_liters_seized": 56970,
+      "property_seizures": 0,
+      "rescued_people": 2
+    },
+    {
+      "state_code": "CHP",
+      "state": "Chiapas",
+      "operations": 107,
+      "detentions": 66,
+      "firearms_seized": 24,
+      "vehicles_seized": 10,
+      "narcotics_kg": 65.8,
+      "fuel_liters_seized": 62731,
+      "property_seizures": 12,
+      "rescued_people": 5
+    },
+    {
+      "state_code": "CHH",
+      "state": "Chihuahua",
+      "operations": 31,
+      "detentions": 23,
+      "firearms_seized": 27,
+      "vehicles_seized": 5,
+      "narcotics_kg": 141.5,
+      "fuel_liters_seized": 22541,
+      "property_seizures": 9,
+      "rescued_people": 4
+    },
+    {
+      "state_code": "CMX",
+      "state": "Ciudad de México",
+      "operations": 23,
+      "detentions": 70,
+      "firearms_seized": 37,
+      "vehicles_seized": 5,
+      "narcotics_kg": 370.0,
+      "fuel_liters_seized": 24807,
+      "property_seizures": 1,
+      "rescued_people": 8
+    },
+    {
+      "state_code": "COA",
+      "state": "Coahuila",
+      "operations": 55,
+      "detentions": 92,
+      "firearms_seized": 42,
+      "vehicles_seized": 13,
+      "narcotics_kg": 222.8,
+      "fuel_liters_seized": 46174,
+      "property_seizures": 1,
+      "rescued_people": 0
+    },
+    {
+      "state_code": "COL",
+      "state": "Colima",
+      "operations": 102,
+      "detentions": 41,
+      "firearms_seized": 21,
+      "vehicles_seized": 4,
+      "narcotics_kg": 326.2,
+      "fuel_liters_seized": 56785,
+      "property_seizures": 1,
+      "rescued_people": 6
+    },
+    {
+      "state_code": "DUR",
+      "state": "Durango",
+      "operations": 53,
+      "detentions": 70,
+      "firearms_seized": 26,
+      "vehicles_seized": 7,
+      "narcotics_kg": 145.7,
+      "fuel_liters_seized": 13730,
+      "property_seizures": 10,
+      "rescued_people": 4
+    },
+    {
+      "state_code": "GUA",
+      "state": "Guanajuato",
+      "operations": 107,
+      "detentions": 94,
+      "firearms_seized": 7,
+      "vehicles_seized": 21,
+      "narcotics_kg": 244.2,
+      "fuel_liters_seized": 35005,
+      "property_seizures": 11,
+      "rescued_people": 3
+    },
+    {
+      "state_code": "GRO",
+      "state": "Guerrero",
+      "operations": 38,
+      "detentions": 71,
+      "firearms_seized": 27,
+      "vehicles_seized": 10,
+      "narcotics_kg": 376.1,
+      "fuel_liters_seized": 41943,
+      "property_seizures": 11,
+      "rescued_people": 8
+    },
+    {
+      "state_code": "HID",
+      "state": "Hidalgo",
+      "operations": 46,
+      "detentions": 53,
+      "firearms_seized": 6,
+      "vehicles_seized": 9,
+      "narcotics_kg": 313.7,
+      "fuel_liters_seized": 52759,
+      "property_seizures": 5,
+      "rescued_people": 6
+    },
+    {
+      "state_code": "JAL",
+      "state": "Jalisco",
+      "operations": 52,
+      "detentions": 20,
+      "firearms_seized": 16,
+      "vehicles_seized": 20,
+      "narcotics_kg": 334.0,
+      "fuel_liters_seized": 20622,
+      "property_seizures": 3,
+      "rescued_people": 7
+    },
+    {
+      "state_code": "MEX",
+      "state": "Estado de México",
+      "operations": 68,
+      "detentions": 94,
+      "firearms_seized": 32,
+      "vehicles_seized": 6,
+      "narcotics_kg": 106.5,
+      "fuel_liters_seized": 16162,
+      "property_seizures": 11,
+      "rescued_people": 8
+    },
+    {
+      "state_code": "MIC",
+      "state": "Michoacán",
+      "operations": 86,
+      "detentions": 45,
+      "firearms_seized": 40,
+      "vehicles_seized": 15,
+      "narcotics_kg": 342.0,
+      "fuel_liters_seized": 26175,
+      "property_seizures": 5,
+      "rescued_people": 3
+    },
+    {
+      "state_code": "MOR",
+      "state": "Morelos",
+      "operations": 35,
+      "detentions": 77,
+      "firearms_seized": 34,
+      "vehicles_seized": 4,
+      "narcotics_kg": 289.2,
+      "fuel_liters_seized": 56433,
+      "property_seizures": 1,
+      "rescued_people": 2
+    },
+    {
+      "state_code": "NAY",
+      "state": "Nayarit",
+      "operations": 98,
+      "detentions": 32,
+      "firearms_seized": 30,
+      "vehicles_seized": 21,
+      "narcotics_kg": 31.6,
+      "fuel_liters_seized": 25009,
+      "property_seizures": 9,
+      "rescued_people": 7
+    },
+    {
+      "state_code": "NLE",
+      "state": "Nuevo León",
+      "operations": 85,
+      "detentions": 44,
+      "firearms_seized": 38,
+      "vehicles_seized": 2,
+      "narcotics_kg": 261.1,
+      "fuel_liters_seized": 7507,
+      "property_seizures": 10,
+      "rescued_people": 8
+    },
+    {
+      "state_code": "OAX",
+      "state": "Oaxaca",
+      "operations": 114,
+      "detentions": 46,
+      "firearms_seized": 24,
+      "vehicles_seized": 5,
+      "narcotics_kg": 117.2,
+      "fuel_liters_seized": 10365,
+      "property_seizures": 7,
+      "rescued_people": 0
+    },
+    {
+      "state_code": "PUE",
+      "state": "Puebla",
+      "operations": 110,
+      "detentions": 45,
+      "firearms_seized": 35,
+      "vehicles_seized": 26,
+      "narcotics_kg": 74.5,
+      "fuel_liters_seized": 59809,
+      "property_seizures": 1,
+      "rescued_people": 4
+    },
+    {
+      "state_code": "QUE",
+      "state": "Querétaro",
+      "operations": 99,
+      "detentions": 76,
+      "firearms_seized": 41,
+      "vehicles_seized": 8,
+      "narcotics_kg": 64.9,
+      "fuel_liters_seized": 49971,
+      "property_seizures": 2,
+      "rescued_people": 8
+    },
+    {
+      "state_code": "ROO",
+      "state": "Quintana Roo",
+      "operations": 85,
+      "detentions": 12,
+      "firearms_seized": 41,
+      "vehicles_seized": 12,
+      "narcotics_kg": 189.8,
+      "fuel_liters_seized": 7331,
+      "property_seizures": 5,
+      "rescued_people": 4
+    },
+    {
+      "state_code": "SLP",
+      "state": "San Luis Potosí",
+      "operations": 48,
+      "detentions": 19,
+      "firearms_seized": 18,
+      "vehicles_seized": 20,
+      "narcotics_kg": 360.3,
+      "fuel_liters_seized": 5613,
+      "property_seizures": 11,
+      "rescued_people": 7
+    },
+    {
+      "state_code": "SIN",
+      "state": "Sinaloa",
+      "operations": 26,
+      "detentions": 80,
+      "firearms_seized": 11,
+      "vehicles_seized": 6,
+      "narcotics_kg": 253.4,
+      "fuel_liters_seized": 62052,
+      "property_seizures": 8,
+      "rescued_people": 2
+    },
+    {
+      "state_code": "SON",
+      "state": "Sonora",
+      "operations": 51,
+      "detentions": 79,
+      "firearms_seized": 41,
+      "vehicles_seized": 15,
+      "narcotics_kg": 366.7,
+      "fuel_liters_seized": 60877,
+      "property_seizures": 8,
+      "rescued_people": 3
+    },
+    {
+      "state_code": "TAB",
+      "state": "Tabasco",
+      "operations": 109,
+      "detentions": 51,
+      "firearms_seized": 28,
+      "vehicles_seized": 23,
+      "narcotics_kg": 249.8,
+      "fuel_liters_seized": 28711,
+      "property_seizures": 8,
+      "rescued_people": 7
+    },
+    {
+      "state_code": "TAM",
+      "state": "Tamaulipas",
+      "operations": 33,
+      "detentions": 43,
+      "firearms_seized": 17,
+      "vehicles_seized": 4,
+      "narcotics_kg": 133.8,
+      "fuel_liters_seized": 38555,
+      "property_seizures": 8,
+      "rescued_people": 3
+    },
+    {
+      "state_code": "TLA",
+      "state": "Tlaxcala",
+      "operations": 93,
+      "detentions": 40,
+      "firearms_seized": 3,
+      "vehicles_seized": 4,
+      "narcotics_kg": 271.3,
+      "fuel_liters_seized": 3858,
+      "property_seizures": 3,
+      "rescued_people": 1
+    },
+    {
+      "state_code": "VER",
+      "state": "Veracruz",
+      "operations": 22,
+      "detentions": 54,
+      "firearms_seized": 7,
+      "vehicles_seized": 18,
+      "narcotics_kg": 96.5,
+      "fuel_liters_seized": 43842,
+      "property_seizures": 7,
+      "rescued_people": 3
+    },
+    {
+      "state_code": "YUC",
+      "state": "Yucatán",
+      "operations": 87,
+      "detentions": 28,
+      "firearms_seized": 39,
+      "vehicles_seized": 20,
+      "narcotics_kg": 183.8,
+      "fuel_liters_seized": 51420,
+      "property_seizures": 7,
+      "rescued_people": 6
+    },
+    {
+      "state_code": "ZAC",
+      "state": "Zacatecas",
+      "operations": 42,
+      "detentions": 24,
+      "firearms_seized": 9,
+      "vehicles_seized": 23,
+      "narcotics_kg": 168.4,
+      "fuel_liters_seized": 27759,
+      "property_seizures": 6,
+      "rescued_people": 7
+    }
+  ],
+  "monthly_trends": [
+    {
+      "month": "2026-01",
+      "operations": 173,
+      "detentions": 115,
+      "seizure_events": 77
+    },
+    {
+      "month": "2026-02",
+      "operations": 263,
+      "detentions": 176,
+      "seizure_events": 172
+    },
+    {
+      "month": "2026-03",
+      "operations": 187,
+      "detentions": 153,
+      "seizure_events": 94
+    },
+    {
+      "month": "2026-04",
+      "operations": 208,
+      "detentions": 204,
+      "seizure_events": 87
+    },
+    {
+      "month": "2026-05",
+      "operations": 268,
+      "detentions": 136,
+      "seizure_events": 105
+    },
+    {
+      "month": "2026-06",
+      "operations": 278,
+      "detentions": 153,
+      "seizure_events": 181
+    },
+    {
+      "month": "2026-07",
+      "operations": 179,
+      "detentions": 203,
+      "seizure_events": 173
+    },
+    {
+      "month": "2026-08",
+      "operations": 300,
+      "detentions": 115,
+      "seizure_events": 76
+    },
+    {
+      "month": "2026-09",
+      "operations": 298,
+      "detentions": 93,
+      "seizure_events": 81
+    },
+    {
+      "month": "2026-10",
+      "operations": 220,
+      "detentions": 132,
+      "seizure_events": 122
+    },
+    {
+      "month": "2026-11",
+      "operations": 284,
+      "detentions": 213,
+      "seizure_events": 97
+    },
+    {
+      "month": "2026-12",
+      "operations": 262,
+      "detentions": 105,
+      "seizure_events": 91
+    }
+  ],
+  "institutions": [
+    {
+      "institution": "Guardia Nacional",
+      "operations": 127,
+      "detentions": 15,
+      "seizure_events": 119
+    },
+    {
+      "institution": "Secretaría de la Defensa Nacional",
+      "operations": 97,
+      "detentions": 131,
+      "seizure_events": 93
+    },
+    {
+      "institution": "Secretaría de Marina",
+      "operations": 138,
+      "detentions": 157,
+      "seizure_events": 144
+    },
+    {
+      "institution": "Fiscalía General de la República",
+      "operations": 69,
+      "detentions": 63,
+      "seizure_events": 95
+    },
+    {
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operations": 85,
+      "detentions": 29,
+      "seizure_events": 35
+    },
+    {
+      "institution": "Fiscalía Estatal",
+      "operations": 221,
+      "detentions": 95,
+      "seizure_events": 34
+    },
+    {
+      "institution": "Policía Estatal",
+      "operations": 42,
+      "detentions": 164,
+      "seizure_events": 142
+    },
+    {
+      "institution": "Policía Municipal",
+      "operations": 158,
+      "detentions": 150,
+      "seizure_events": 60
+    }
+  ],
+  "events": [
+    {
+      "event_id": "DEMO-2026-0001",
+      "date": "2026-02-02",
+      "state_code": "COA",
+      "state": "Coahuila",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Cateo",
+      "status": "publicado",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 4.7,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0002",
+      "date": "2026-03-03",
+      "state_code": "MEX",
+      "state": "Estado de México",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Patrullaje",
+      "status": "pendiente_revision",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 8.4,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0003",
+      "date": "2026-04-04",
+      "state_code": "QUE",
+      "state": "Querétaro",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Acción de investigación",
+      "status": "validado",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 12.1,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0004",
+      "date": "2026-05-05",
+      "state_code": "TLA",
+      "state": "Tlaxcala",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Puesto de inspección",
+      "status": "publicado",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 15.8,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0005",
+      "date": "2026-06-06",
+      "state_code": "CAM",
+      "state": "Campeche",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Fiscalía Estatal",
+      "operation_type": "Operativo coordinado",
+      "status": "pendiente_revision",
+      "detentions": 5,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 19.5,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0006",
+      "date": "2026-07-07",
+      "state_code": "GUA",
+      "state": "Guanajuato",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Policía Estatal",
+      "operation_type": "Cateo",
+      "status": "validado",
+      "detentions": 6,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 23.2,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0007",
+      "date": "2026-08-08",
+      "state_code": "NAY",
+      "state": "Nayarit",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Policía Municipal",
+      "operation_type": "Patrullaje",
+      "status": "publicado",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 26.9,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0008",
+      "date": "2026-09-09",
+      "state_code": "SIN",
+      "state": "Sinaloa",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Guardia Nacional",
+      "operation_type": "Acción de investigación",
+      "status": "pendiente_revision",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 30.6,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0009",
+      "date": "2026-10-10",
+      "state_code": "ZAC",
+      "state": "Zacatecas",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Puesto de inspección",
+      "status": "validado",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 34.3,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0010",
+      "date": "2026-11-11",
+      "state_code": "CMX",
+      "state": "Ciudad de México",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Operativo coordinado",
+      "status": "publicado",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 38.0,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0011",
+      "date": "2026-01-12",
+      "state_code": "JAL",
+      "state": "Jalisco",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Cateo",
+      "status": "pendiente_revision",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 41.7,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0012",
+      "date": "2026-02-13",
+      "state_code": "PUE",
+      "state": "Puebla",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Patrullaje",
+      "status": "validado",
+      "detentions": 5,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 45.4,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0013",
+      "date": "2026-03-14",
+      "state_code": "TAM",
+      "state": "Tamaulipas",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Fiscalía Estatal",
+      "operation_type": "Acción de investigación",
+      "status": "publicado",
+      "detentions": 6,
+      "priority_targets": 1,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 49.1,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0014",
+      "date": "2026-04-15",
+      "state_code": "BCS",
+      "state": "Baja California Sur",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Policía Estatal",
+      "operation_type": "Puesto de inspección",
+      "status": "pendiente_revision",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 52.8,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0015",
+      "date": "2026-05-16",
+      "state_code": "DUR",
+      "state": "Durango",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Policía Municipal",
+      "operation_type": "Operativo coordinado",
+      "status": "validado",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 56.5,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0016",
+      "date": "2026-06-17",
+      "state_code": "MOR",
+      "state": "Morelos",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Guardia Nacional",
+      "operation_type": "Cateo",
+      "status": "publicado",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 60.2,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0017",
+      "date": "2026-07-18",
+      "state_code": "SLP",
+      "state": "San Luis Potosí",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Patrullaje",
+      "status": "pendiente_revision",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 63.9,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0018",
+      "date": "2026-08-19",
+      "state_code": "YUC",
+      "state": "Yucatán",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Acción de investigación",
+      "status": "validado",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 67.6,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0019",
+      "date": "2026-09-20",
+      "state_code": "CHH",
+      "state": "Chihuahua",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Puesto de inspección",
+      "status": "publicado",
+      "detentions": 5,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 71.3,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0020",
+      "date": "2026-10-21",
+      "state_code": "HID",
+      "state": "Hidalgo",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Operativo coordinado",
+      "status": "pendiente_revision",
+      "detentions": 6,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 75.0,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0021",
+      "date": "2026-11-22",
+      "state_code": "OAX",
+      "state": "Oaxaca",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Fiscalía Estatal",
+      "operation_type": "Cateo",
+      "status": "validado",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 78.7,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0022",
+      "date": "2026-01-23",
+      "state_code": "TAB",
+      "state": "Tabasco",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Policía Estatal",
+      "operation_type": "Patrullaje",
+      "status": "publicado",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 82.4,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0023",
+      "date": "2026-02-24",
+      "state_code": "BCN",
+      "state": "Baja California",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Policía Municipal",
+      "operation_type": "Acción de investigación",
+      "status": "pendiente_revision",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 86.1,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0024",
+      "date": "2026-03-25",
+      "state_code": "COL",
+      "state": "Colima",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Guardia Nacional",
+      "operation_type": "Puesto de inspección",
+      "status": "validado",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 89.8,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0025",
+      "date": "2026-04-26",
+      "state_code": "MIC",
+      "state": "Michoacán",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Operativo coordinado",
+      "status": "publicado",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 93.5,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0026",
+      "date": "2026-05-01",
+      "state_code": "ROO",
+      "state": "Quintana Roo",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Cateo",
+      "status": "pendiente_revision",
+      "detentions": 5,
+      "priority_targets": 1,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 97.2,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0027",
+      "date": "2026-06-02",
+      "state_code": "VER",
+      "state": "Veracruz",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Patrullaje",
+      "status": "validado",
+      "detentions": 6,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 100.9,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0028",
+      "date": "2026-07-03",
+      "state_code": "CHP",
+      "state": "Chiapas",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Acción de investigación",
+      "status": "publicado",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 104.6,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0029",
+      "date": "2026-08-04",
+      "state_code": "GRO",
+      "state": "Guerrero",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Fiscalía Estatal",
+      "operation_type": "Puesto de inspección",
+      "status": "pendiente_revision",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 108.3,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0030",
+      "date": "2026-09-05",
+      "state_code": "NLE",
+      "state": "Nuevo León",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Policía Estatal",
+      "operation_type": "Operativo coordinado",
+      "status": "validado",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 112.0,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0031",
+      "date": "2026-10-06",
+      "state_code": "SON",
+      "state": "Sonora",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Policía Municipal",
+      "operation_type": "Cateo",
+      "status": "publicado",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 115.7,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0032",
+      "date": "2026-11-07",
+      "state_code": "AGU",
+      "state": "Aguascalientes",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Guardia Nacional",
+      "operation_type": "Patrullaje",
+      "status": "pendiente_revision",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 119.4,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0033",
+      "date": "2026-01-08",
+      "state_code": "COA",
+      "state": "Coahuila",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Acción de investigación",
+      "status": "validado",
+      "detentions": 5,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 123.1,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0034",
+      "date": "2026-02-09",
+      "state_code": "MEX",
+      "state": "Estado de México",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Puesto de inspección",
+      "status": "publicado",
+      "detentions": 6,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 1.8,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0035",
+      "date": "2026-03-10",
+      "state_code": "QUE",
+      "state": "Querétaro",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Operativo coordinado",
+      "status": "pendiente_revision",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 5.5,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0036",
+      "date": "2026-04-11",
+      "state_code": "TLA",
+      "state": "Tlaxcala",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Cateo",
+      "status": "validado",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 9.2,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0037",
+      "date": "2026-05-12",
+      "state_code": "CAM",
+      "state": "Campeche",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Fiscalía Estatal",
+      "operation_type": "Patrullaje",
+      "status": "publicado",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 12.9,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0038",
+      "date": "2026-06-13",
+      "state_code": "GUA",
+      "state": "Guanajuato",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Policía Estatal",
+      "operation_type": "Acción de investigación",
+      "status": "pendiente_revision",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 16.6,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0039",
+      "date": "2026-07-14",
+      "state_code": "NAY",
+      "state": "Nayarit",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Policía Municipal",
+      "operation_type": "Puesto de inspección",
+      "status": "validado",
+      "detentions": 4,
+      "priority_targets": 1,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 20.3,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0040",
+      "date": "2026-08-15",
+      "state_code": "SIN",
+      "state": "Sinaloa",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Guardia Nacional",
+      "operation_type": "Operativo coordinado",
+      "status": "publicado",
+      "detentions": 5,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 24.0,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0041",
+      "date": "2026-09-16",
+      "state_code": "ZAC",
+      "state": "Zacatecas",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Cateo",
+      "status": "pendiente_revision",
+      "detentions": 6,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 27.7,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0042",
+      "date": "2026-10-17",
+      "state_code": "CMX",
+      "state": "Ciudad de México",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Patrullaje",
+      "status": "validado",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 31.4,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0043",
+      "date": "2026-11-18",
+      "state_code": "JAL",
+      "state": "Jalisco",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Acción de investigación",
+      "status": "publicado",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 35.1,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0044",
+      "date": "2026-01-19",
+      "state_code": "PUE",
+      "state": "Puebla",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Puesto de inspección",
+      "status": "pendiente_revision",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 38.8,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0045",
+      "date": "2026-02-20",
+      "state_code": "TAM",
+      "state": "Tamaulipas",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Fiscalía Estatal",
+      "operation_type": "Operativo coordinado",
+      "status": "validado",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 42.5,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0046",
+      "date": "2026-03-21",
+      "state_code": "BCS",
+      "state": "Baja California Sur",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Policía Estatal",
+      "operation_type": "Cateo",
+      "status": "publicado",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 46.2,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0047",
+      "date": "2026-04-22",
+      "state_code": "DUR",
+      "state": "Durango",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Policía Municipal",
+      "operation_type": "Patrullaje",
+      "status": "pendiente_revision",
+      "detentions": 5,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 49.9,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0048",
+      "date": "2026-05-23",
+      "state_code": "MOR",
+      "state": "Morelos",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Guardia Nacional",
+      "operation_type": "Acción de investigación",
+      "status": "validado",
+      "detentions": 6,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 53.6,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0049",
+      "date": "2026-06-24",
+      "state_code": "SLP",
+      "state": "San Luis Potosí",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Puesto de inspección",
+      "status": "publicado",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 57.3,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0050",
+      "date": "2026-07-25",
+      "state_code": "YUC",
+      "state": "Yucatán",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Operativo coordinado",
+      "status": "pendiente_revision",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 61.0,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0051",
+      "date": "2026-08-26",
+      "state_code": "CHH",
+      "state": "Chihuahua",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Cateo",
+      "status": "validado",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 64.7,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0052",
+      "date": "2026-09-01",
+      "state_code": "HID",
+      "state": "Hidalgo",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Patrullaje",
+      "status": "publicado",
+      "detentions": 3,
+      "priority_targets": 1,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 68.4,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0053",
+      "date": "2026-10-02",
+      "state_code": "OAX",
+      "state": "Oaxaca",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Fiscalía Estatal",
+      "operation_type": "Acción de investigación",
+      "status": "pendiente_revision",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 72.1,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0054",
+      "date": "2026-11-03",
+      "state_code": "TAB",
+      "state": "Tabasco",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Policía Estatal",
+      "operation_type": "Puesto de inspección",
+      "status": "validado",
+      "detentions": 5,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "cash",
+          "label": "Dinero asegurado",
+          "quantity": 75.8,
+          "unit": "MXN"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0055",
+      "date": "2026-01-04",
+      "state_code": "BCN",
+      "state": "Baja California",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Policía Municipal",
+      "operation_type": "Operativo coordinado",
+      "status": "publicado",
+      "detentions": 6,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "properties",
+          "label": "Inmuebles",
+          "quantity": 79.5,
+          "unit": "inmuebles"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0056",
+      "date": "2026-02-05",
+      "state_code": "COL",
+      "state": "Colima",
+      "municipality": "Municipio demostrativo 04",
+      "institution": "Guardia Nacional",
+      "operation_type": "Cateo",
+      "status": "pendiente_revision",
+      "detentions": 0,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "narcotics",
+          "label": "Estupefacientes",
+          "quantity": 83.2,
+          "unit": "kg"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0057",
+      "date": "2026-03-06",
+      "state_code": "MIC",
+      "state": "Michoacán",
+      "municipality": "Municipio demostrativo 07",
+      "institution": "Secretaría de la Defensa Nacional",
+      "operation_type": "Patrullaje",
+      "status": "validado",
+      "detentions": 1,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "firearms",
+          "label": "Armas de fuego",
+          "quantity": 86.9,
+          "unit": "piezas"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0058",
+      "date": "2026-04-07",
+      "state_code": "ROO",
+      "state": "Quintana Roo",
+      "municipality": "Municipio demostrativo 10",
+      "institution": "Secretaría de Marina",
+      "operation_type": "Acción de investigación",
+      "status": "publicado",
+      "detentions": 2,
+      "priority_targets": 0,
+      "rescued_people": 1,
+      "seizures": [
+        {
+          "category": "ammunition",
+          "label": "Municiones",
+          "quantity": 90.6,
+          "unit": "cartuchos"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0059",
+      "date": "2026-05-08",
+      "state_code": "VER",
+      "state": "Veracruz",
+      "municipality": "Municipio demostrativo 13",
+      "institution": "Fiscalía General de la República",
+      "operation_type": "Puesto de inspección",
+      "status": "pendiente_revision",
+      "detentions": 3,
+      "priority_targets": 0,
+      "rescued_people": 2,
+      "seizures": [
+        {
+          "category": "vehicles",
+          "label": "Vehículos",
+          "quantity": 94.3,
+          "unit": "unidades"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    },
+    {
+      "event_id": "DEMO-2026-0060",
+      "date": "2026-06-09",
+      "state_code": "CHP",
+      "state": "Chiapas",
+      "municipality": "Municipio demostrativo 01",
+      "institution": "Secretaría de Seguridad y Protección Ciudadana",
+      "operation_type": "Operativo coordinado",
+      "status": "validado",
+      "detentions": 4,
+      "priority_targets": 0,
+      "rescued_people": 0,
+      "seizures": [
+        {
+          "category": "fuel",
+          "label": "Hidrocarburos",
+          "quantity": 98.0,
+          "unit": "litros"
+        }
+      ],
+      "source": "Registro ficticio generado exclusivamente para demostración",
+      "sensitivity": "agregado_demo",
+      "notes": "Dato sintético; no corresponde a un hecho real."
+    }
+  ],
+  "data_quality": {
+    "validation_rules": [
+      "No sumar unidades de medida incompatibles.",
+      "Distinguir persona detenida de persona puesta a disposición, vinculada a proceso o sentenciada.",
+      "Evitar doble contabilización de un mismo evento, persona o bien.",
+      "Los indicadores ejecutivos deben excluir registros no validados o no publicados.",
+      "Cada cifra debe poder rastrearse a sus registros de origen."
+    ],
+    "demo_behavior": "Los registros ficticios pueden utilizarse para probar filtros, mapas, gráficas, tablas y flujos de validación; deben conservar siempre la etiqueta DEMO."
+  }
+}
